@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink-950 text-white font-body;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-gold-500 text-ink-950;
+  }
+}
+
+@layer components {
+  .field-label {
+    @apply block text-xs uppercase tracking-[0.16em] text-white/55 mb-2;
+  }
+
+  .field-input {
+    @apply w-full bg-ink-950 border border-white/15 px-4 py-3 text-sm text-white outline-none focus:border-gold-400 transition-colors;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #260018;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5a1f43;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #dc9548;
+}
